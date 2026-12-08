@@ -2,7 +2,7 @@
 
 A simple personal finance dashboard to track income, expenses, and money owed to you. It runs entirely in the browser, with no backend and no login.
 
-**Live demo:** https://juzair-prog.github.io/REPLACE-WITH-REPO-NAME/
+**Live demo:** https://juzair-prog.github.io/fund-manager/
 
 <!-- Add a screenshot here after deploying:
 ![Fund Manager screenshot](screenshot.png)
